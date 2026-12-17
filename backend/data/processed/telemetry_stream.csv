@@ -1,0 +1,19 @@
+timestamp,plant_id,line_id,station_id,asset_id,metric_name,metric_value,rolling_variance,drift_score,threshold_breach_flag
+2026-09-30 13:00:00,FAC-GIGA-01,line-2,station-04,DISP-ROBOT-4B,flow_rate_ml_s,14.2,0.12,0.05,0
+2026-09-30 13:05:00,FAC-GIGA-01,line-2,station-04,DISP-ROBOT-4B,flow_rate_ml_s,14.6,0.18,0.15,0
+2026-09-30 13:10:00,FAC-GIGA-01,line-2,station-04,DISP-ROBOT-4B,flow_rate_ml_s,15.4,0.42,0.38,0
+2026-09-30 13:15:00,FAC-GIGA-01,line-2,station-04,DISP-ROBOT-4B,flow_rate_ml_s,16.2,0.85,0.58,1
+2026-09-30 13:20:00,FAC-GIGA-01,line-2,station-04,DISP-ROBOT-4B,flow_rate_ml_s,17.1,1.15,0.74,1
+2026-09-30 13:25:00,FAC-GIGA-01,line-2,station-04,DISP-ROBOT-4B,flow_rate_ml_s,18.4,1.48,0.88,1
+2026-09-30 13:00:00,FAC-GIGA-01,line-2,station-04,DISP-ROBOT-4B,nozzle_pressure_psi,115.0,2.1,0.04,0
+2026-09-30 13:10:00,FAC-GIGA-01,line-2,station-04,DISP-ROBOT-4B,nozzle_pressure_psi,124.0,5.2,0.32,0
+2026-09-30 13:25:00,FAC-GIGA-01,line-2,station-04,DISP-ROBOT-4B,nozzle_pressure_psi,142.0,14.8,0.85,1
+2026-09-30 13:00:00,FAC-GIGA-01,line-2,station-04,DISP-ROBOT-4B,paste_temp_c,23.5,0.2,0.02,0
+2026-09-30 13:25:00,FAC-GIGA-01,line-2,station-04,DISP-ROBOT-4B,paste_temp_c,19.2,1.8,0.72,1
+2026-09-30 13:00:00,FAC-GIGA-01,line-1,station-02,WELD-LASER-02,protective_glass_temp_c,45.2,0.8,0.05,0
+2026-09-30 13:10:00,FAC-GIGA-01,line-1,station-02,WELD-LASER-02,protective_glass_temp_c,56.0,3.4,0.41,0
+2026-09-30 13:25:00,FAC-GIGA-01,line-1,station-02,WELD-LASER-02,protective_glass_temp_c,68.5,8.1,0.65,1
+2026-09-30 13:00:00,FAC-GIGA-01,line-3,station-09,HIPOT-TEST-09,hi_pot_dwell_sec,3.5,0.05,0.02,0
+2026-09-30 13:15:00,FAC-GIGA-01,line-3,station-09,HIPOT-TEST-09,hi_pot_dwell_sec,4.1,0.22,0.25,0
+2026-09-30 13:25:00,FAC-GIGA-01,line-3,station-09,HIPOT-TEST-09,hi_pot_dwell_sec,4.8,0.48,0.42,1
+2026-09-30 13:25:00,FAC-GIGA-01,line-3,station-09,HIPOT-TEST-09,hv_interlock_voltage_v,840.0,45.0,0.95,1

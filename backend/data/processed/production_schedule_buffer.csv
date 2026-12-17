@@ -1,0 +1,4 @@
+shift_id,line_id,target_units,actual_units,buffer_level_units,starvation_risk_minutes
+SHIFT-2,line-1,160,158,18,120.0
+SHIFT-2,line-2,160,142,5,28.0
+SHIFT-2,line-3,160,139,12,75.0

@@ -1,0 +1,34 @@
+[
+  {
+    "ticket_id": "TKT-SOP-402",
+    "error_code": "ERR-DISP-402",
+    "station_id": "station-04",
+    "root_cause_category": "Fluid Dispense Orifice Occlusion & Non-Newtonian Viscosity Surge",
+    "resolution_sop": "SOP #44: High-Pressure Dispense Orifice Remediation. 1) Engage lockout/tagout (LOTO) on pneumatic valve PV-104. 2) Remove dispense tip and inspect with 10x optical loupe for cured alumina filler crust. 3) Run automated 10-minute 99% IPA solvent flush. 4) Recalibrate laser displacement sensor offset to 1.25mm (+/-0.05mm). 15 min buffer remaining before Line 3 starve.",
+    "resolution_notes": "Viscous TIM-2 paste exhibits shear-thickening when manifold temp drops below 20.0 C. Maintain inline heater zone H-2 at 23.5 C to prevent recurring occlusion."
+  },
+  {
+    "ticket_id": "TKT-SOP-109",
+    "error_code": "WRN-LASER-109",
+    "station_id": "station-02",
+    "root_cause_category": "Laser Optics Thermal Lensing & Copper Spatter Attenuation",
+    "resolution_sop": "SOP #19: Laser Weld Head Protective Slide Quick-Change. 1) Lockout laser shutter interlock. 2) Eject optical cassette C-1 inside laminar hood. 3) Inspect for copper micro-spatter. 4) Install calibrated quartz cover slide. Verify beam focal plane with acoustic sensor coupon.",
+    "resolution_notes": "Clean optical cassette eliminates focal drift and prevents porosity defects in busbar weld seams."
+  },
+  {
+    "ticket_id": "TKT-SAF-901",
+    "error_code": "SAF-HV-901",
+    "station_id": "station-09",
+    "root_cause_category": "High Voltage Safety Interlock Tripped - Dangerous Residual Busbar Charge",
+    "resolution_sop": "SOP #01: MANDATORY HIGH-VOLTAGE SAFETY STOP PROTOCOL. 1) Immediate line emergency stop (E-STOP). 2) Apply high-voltage dielectric grounding wand to busbar terminals. 3) Verify 0.0V using calibrated CAT-IV 1000V meter before any manual access. Overrides all production quotas.",
+    "resolution_notes": "Capacitive discharge circuit relay bank R-03 failed to complete bleed sequence. Requires safety engineer sign-off."
+  },
+  {
+    "ticket_id": "TKT-BUF-204",
+    "error_code": "WRN-BUF-204",
+    "station_id": "station-04",
+    "root_cause_category": "Inter-Line Accumulator Buffer Depletion",
+    "resolution_sop": "SOP #62: Line 2 Dynamic Pacing & Buffer Balancing. 1) Throttle upstream module welding cycle to 38s takt. 2) Deploy auxiliary manual paste cart to relieve Station 4. 3) Transfer 6 pre-inspected buffer packs from Staging Bay Alpha.",
+    "resolution_notes": "Prevents downstream pack marriage stoppage and stabilizes line output."
+  }
+]

@@ -1,0 +1,11 @@
+plant_id,line_id,station_id,asset_id,assigned_technician_id
+FAC-GIGA-01,line-1,station-01,CELL-SORT-01,TECH-101
+FAC-GIGA-01,line-1,station-02,WELD-LASER-02,TECH-102
+FAC-GIGA-01,line-1,station-03,COLD-PLATE-03,TECH-103
+FAC-GIGA-01,line-2,station-04,DISP-ROBOT-4B,TECH-402
+FAC-GIGA-01,line-2,station-05,TORQUE-SPINDLE-05,TECH-403
+FAC-GIGA-01,line-2,station-06,HV-INTERCONNECT-06,TECH-404
+FAC-GIGA-01,line-2,station-07,SEAL-ROBOT-07,TECH-405
+FAC-GIGA-01,line-3,station-08,LEAK-HELIUM-08,TECH-301
+FAC-GIGA-01,line-3,station-09,HIPOT-TEST-09,TECH-302
+FAC-GIGA-01,line-3,station-10,BMS-CALIB-10,TECH-303
